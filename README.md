@@ -11,7 +11,7 @@
 
 **Java Backend Developer | Spring Boot Engineer | Cloud & DevOps Practitioner**
 
-[🌐 Live Portfolio](https://rahuldev.pages.dev/) • [💼 LinkedIn](https://www.linkedin.com/in/rahul-kumar-thakur-270050229/) • [💻 GitHub](https://github.com/RahulKumarThakur05) • [📧 Email](mailto:rahulku75564@gmail.com)
+[🌐 Live Portfolio](https://rahuldev.pages.dev/) • [💼 LinkedIn](https://www.linkedin.com/in/rahulkumarthakur2002/) • [💻 GitHub](https://github.com/RahulKumarThakur05) • [📧 Email](mailto:rahulku75564@gmail.com)
 
 </div>
 
@@ -19,23 +19,23 @@
 
 ## 📖 About Me
 
-I'm a **Java Backend Developer** with **1+ year** of production experience independently owning and delivering enterprise-grade backend systems. Currently working as a **Software Engineer at Mactix Global Solutions**, specializing in Spring Boot, microservices architecture, and database optimization. Transitioning into **Cloud & DevOps Engineering** to become a full-stack backend infrastructure specialist.
+I'm a **Java Backend Developer** with **2 years of professional experience** building secure REST APIs and microservices for healthcare and multi-tenant education platforms. I am a **Software Engineer (Associate - G2) at Sneh Bharat Pvt. Ltd.** (Jan 2026–present), following my role as **Associate Software Developer at Vais Engineering Pvt. Ltd.** (Oct 2024–Oct 2025). My focus is Java 17/21, Spring Boot, database performance, security, automated testing, and reliable cloud delivery.
 
 ### 🔥 Core Expertise
 - **Backend Architecture**: Microservices & Monolithic Systems
 - **Database Engineering**: Schema Design, Query Optimization & Indexing
-- **Cloud & DevOps**: AWS, Docker, CI/CD, Kubernetes
-- **Performance Tuning**: 40%+ API Response Time Improvement
+- **Cloud & DevOps**: AWS, Docker, Jenkins and GitLab CI/CD; basic Kubernetes knowledge
+- **Performance Tuning**: 30% lower average API response time in healthcare services; 40% faster SaaS API responses through Redis caching
 - **API Security**: JWT, OAuth2, Spring Security
 - **System Integration**: REST APIs, Payment Gateways, Multi-tenant Architecture
 
 ### 💼 Professional Highlights
-- **Sole developer** across multiple enterprise projects (HMIS, School Management SaaS, LIMS)
-- Designed and built RESTful APIs serving thousands of daily transactions with 99.9% uptime
-- Implemented **Redis-based caching and query indexing** reducing response times by 40%
+- Built HIMS/HMIS backend modules and owned the school management SaaS project end-to-end
+- Developed 100+ REST APIs for hospital workflows handling 1,000+ daily transactions and maintained 99.9% application uptime
+- Optimized PostgreSQL indexes and SQL plans for 35% faster queries; introduced Redis caching in the SaaS platform
 - Integrated **Razorpay payment gateway** for secure transaction processing
 - Independently managed full development lifecycle: requirements → architecture → deployment → maintenance
-- Mentored junior developers and contributed to critical architecture decisions
+- Reviewed 50+ pull requests to maintain code quality and reduce technical debt
 
 ### 🎯 Current Goals
 - Master **AWS cloud services** (EC2, S3, IAM) and infrastructure automation
@@ -50,7 +50,7 @@ I'm a **Java Backend Developer** with **1+ year** of production experience indep
 ### Backend Development
 - **Languages**: Java (Core + Advanced), TypeScript, JavaScript
 - **Frameworks**: Spring Boot, Spring MVC, Spring Security, Spring JPA, Hibernate ORM
-- **Architecture**: Microservices, RESTful APIs, GraphQL, J2EE
+- **Architecture**: Microservices, RESTful APIs, domain-driven design, SOLID
 - **Databases**: MySQL, PostgreSQL, MongoDB, Oracle, Redis (Caching)
 - **Security**: JWT, OAuth2, Spring Security, Role-Based Access Control
 
@@ -62,10 +62,10 @@ I'm a **Java Backend Developer** with **1+ year** of production experience indep
 - **Routing**: React Router v6
 
 ### DevOps & Cloud
-- **Cloud Platforms**: AWS (EC2, S3, IAM)
-- **Containerization**: Docker, Docker Compose, Kubernetes
-- **CI/CD**: Jenkins, GitHub Actions
-- **Monitoring**: SonarQube, Grafana
+- **Cloud Platforms**: AWS (EC2, S3, RDS)
+- **Containerization**: Docker; basic Kubernetes knowledge
+- **CI/CD**: Jenkins, GitLab CI/CD
+- **Learning**: Kubernetes and Kafka fundamentals
 - **Version Control**: Git, GitHub, GitLab
 
 ### Development Tools
@@ -251,7 +251,7 @@ npm run build
 
 6. **☁️ DevOps & Cloud**
    - 6 DevOps skill areas with proficiency levels
-   - Cloud services experience (AWS, Docker, Kubernetes)
+   - Cloud services experience (AWS, Docker); Kubernetes fundamentals
    - CI/CD pipeline knowledge
    - Learning progression indicators
 
@@ -298,7 +298,7 @@ npm run build
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rahul-kumar-thakur-270050229/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rahulkumarthakur2002/)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RahulKumarThakur05)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rahulku75564@gmail.com)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/916207707617?text=Hi%20Rahul!%20I%20came%20across%20your%20portfolio%20and%20would%20like%20to%20connect%20with%20you.)
